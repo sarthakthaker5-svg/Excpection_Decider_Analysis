@@ -397,20 +397,6 @@ The project includes analysis of:
 
 ---
 
-## 📸 Project Output
-
-### Expectation Decider — Analysis Dashboard
-
-<p align="center">
-  <img src="Expectation_Decider_Dashboard.png" width="100%" alt="Expectation Decider Dashboard"/>
-</p>
-
-<p align="center">
-  <sub>Student performance and probability analysis visualization.</sub>
-</p>
-
----
-
 ## 📂 Project Structure
 
 ```text
@@ -485,7 +471,7 @@ jupyter notebook
 
 <div align="center">
 
-<a href="YOUR_VIDEO_LINK_HERE">
+<a href="https://drive.google.com/file/d/1_gNWZn_luagndAwXOGdZcpkCMayrfu_c/view">
 
 <img src="https://img.shields.io/badge/▶_WATCH_PROJECT_DEMONSTRATION-2563EB?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Project Demo"/>
 
@@ -524,7 +510,7 @@ Through this project, I developed practical understanding of:
 
 ### Sarth Thakar
 
-<img src="https://img.shields.io/badge/Focus-Data_Analytics-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Focus-Data_Science-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Interest-Python_Development-16A34A?style=for-the-badge"/>
 
 </div>
